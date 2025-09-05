@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medical Statistical Analysis Tool</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .bg-gradient-blue {
+            background-image: linear-gradient(135deg, #2A4365 0%, #173f5f 100%);
+        }
+        .text-shadow {
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased leading-relaxed">
+
+    <!-- Header -->
+    <header class="p-6 bg-white shadow-md">
+        <div class="container mx-auto flex justify-between items-center">
+            <a href="#" class="text-xl font-bold text-gray-800">
+                Statsfor<span class="text-blue-600">Medics</span>
+            </a>
+            <nav>
+                <a href="#features" class="text-sm font-semibold text-gray-600 hover:text-blue-600 transition-colors duration-200 ml-4 md:ml-6">Features</a>
+                <a href="#about" class="text-sm font-semibold text-gray-600 hover:text-blue-600 transition-colors duration-200 ml-4 md:ml-6">About</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main class="py-12 md:py-24">
+        <section class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-6xl font-extrabold text-gray-900 leading-tight md:leading-snug mb-4">
+                Effortless Medical Statistical Analysis
+            </h1>
+            <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto mb-8">
+                Perform complex statistical tests quickly and accurately, all within your browser. No code, no downloads, just fast results.
+            </p>
+            <div class="mb-8">
+                <a href="#" class="inline-block bg-blue-600 text-white font-bold py-3 px-8 rounded-full shadow-lg hover:bg-blue-700 transition-transform transform hover:scale-105 duration-200">
+                    Launch the Tool
+                </a>
+            </div>
+            <div class="max-w-4xl mx-auto">
+                
+            </div>
+        </section>
+    </main>
+
+    <!-- Features Section -->
+    <section id="features" class="py-16 md:py-24 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-12">
+                Powerful Features at Your Fingertips
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-200 transform hover:-translate-y-1">
+                    <div class="flex items-center justify-center w-12 h-12 bg-blue-100 text-blue-600 rounded-full mb-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0v-5a2 2 0 012-2h2a2 2 0 012 2v5a2 2 0 012 2h2a2 2 0 012-2m-8 0v-5a2 2 0 00-2-2h-2a2 2 0 00-2 2v5a2 2 0 002 2h2a2 2 0 002-2z"></path></svg>
+                    </div>
+                    <h3 class="font-semibold text-lg mb-2">Descriptive Statistics</h3>
+                    <p class="text-gray-500 text-sm">Quickly summarize your data with mean, median, standard deviation, and more.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-200 transform hover:-translate-y-1">
+                    <div class="flex items-center justify-center w-12 h-12 bg-blue-100 text-blue-600 rounded-full mb-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"></path></svg>
+                    </div>
+                    <h3 class="font-semibold text-lg mb-2">T-Tests & Mann-Whitney</h3>
+                    <p class="text-gray-500 text-sm">Compare two independent groups with both parametric and non-parametric tests.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-200 transform hover:-translate-y-1">
+                    <div class="flex items-center justify-center w-12 h-12 bg-blue-100 text-blue-600 rounded-full mb-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <h3 class="font-semibold text-lg mb-2">Paired & Wilcoxon Tests</h3>
+                    <p class="text-gray-500 text-sm">Analyze 'before and after' data for paired samples, regardless of data distribution.</p>
+                </div>
+                <!-- Feature 4 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-200 transform hover:-translate-y-1">
+                    <div class="flex items-center justify-center w-12 h-12 bg-blue-100 text-blue-600 rounded-full mb-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 6l3 1m0 0l-3 9a5 5 0 009.28 4.456l.006.002 1.05-3.693m1.444-5.187L21 6m-5 4h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2a2 2 0 012-2zM9.28 15.69l3.693-1.05c1.196-.342 2.062-1.208 2.404-2.404l1.05-3.693l-3.693 1.05c-1.196.342-2.062 1.208-2.404 2.404l-1.05 3.693z"></path></svg>
+                    </div>
+                    <h3 class="font-semibold text-lg mb-2">ANOVA & Chi-squared</h3>
+                    <p class="text-gray-500 text-sm">Compare multiple groups and analyze the association between categorical variables.</p>
+                </div>
+                <!-- Feature 5 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-200 transform hover:-translate-y-1">
+                    <div class="flex items-center justify-center w-12 h-12 bg-blue-100 text-blue-600 rounded-full mb-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 12l-2 2-2-2m5 2V8a2 2 0 012-2h2a2 2 0 012 2v4m-2 4h-2m-2-4l-2 2-2-2m5 2V8a2 2 0 012-2h2a2 2 0 012 2v4"></path></svg>
+                    </div>
+                    <h3 class="font-semibold text-lg mb-2">Correlation & Regression</h3>
+                    <p class="text-gray-500 text-sm">Visualize and quantify the relationships between your variables.</p>
+                </div>
+                <!-- Feature 6 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-200 transform hover:-translate-y-1">
+                    <div class="flex items-center justify-center w-12 h-12 bg-blue-100 text-blue-600 rounded-full mb-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2m0 0l2-2m-2 2V9"></path></svg>
+                    </div>
+                    <h3 class="font-semibold text-lg mb-2">Kaplan-Meier Survival</h3>
+                    <p class="text-gray-500 text-sm">Perform time-to-event analysis and generate a survival curve.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4 flex flex-col lg:flex-row items-center gap-12">
+            <div class="lg:w-1/2">
+                <img src="https://placehold.co/600x400/081C40/FFFFFF?text=Medical+Data+Analysis" alt="Illustration of medical data" class="rounded-xl shadow-2xl">
+            </div>
+            <div class="lg:w-1/2">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6">
+                    Designed for Clinicians and Researchers
+                </h2>
+                <p class="text-gray-500 mb-6">
+                    StatsforMedics was built to simplify the statistical analysis workflow for medical professionals. We understand that your time is valuable. Our intuitive interface allows you to get meaningful insights from your data without the steep learning curve of complex statistical software. Simply paste your data, click a button, and get clear, interpretable results instantly.
+                </p>
+                <p class="text-gray-500">
+                    With a focus on clarity and security, you can trust that your data is being handled responsibly. Start analyzing your research data today and accelerate your findings.
+                </p>
+                <div class="mt-8">
+                    <a href="#" class="inline-block bg-blue-600 text-white font-bold py-3 px-8 rounded-full shadow-lg hover:bg-blue-700 transition-colors duration-200">
+                        Try It Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-6">
+        <div class="container mx-auto px-4 text-center text-sm">
+            <p>&copy; 2024 StatsforMedics. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
